@@ -1,0 +1,5 @@
+private/
+*.zip
+*.pdf
+.env
+users.json
